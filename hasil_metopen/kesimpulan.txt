@@ -1,0 +1,10 @@
+Hasil akhir (data test)
+Akurasi : 0.7930
+Balanced accuracy : 0.6700
+F1-macro : 0.5809
+MCC : 0.5545
+
+KESIMPULAN
+1. Pseudo-labeling meningkatkan F1-macro SetFit: 0.5808 -> 0.5809 (selisih +0.0002).
+2. Metode dengan F1-macro tertinggi: IndoBERT fine-tuning (0.5971).
+3. Keterbatasan: label berasal dari rating (bukan anotasi manusia) dan kelas sangat tidak seimbang.
